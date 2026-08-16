@@ -312,7 +312,7 @@ Due to GitHub's file size limits, the trained model files are not included direc
 | `reference_data.joblib` | `models/` |
 
 ### How to Set Up
-1. Go to the [Releases page](../../releases) of this repository.
+1. Go to the. [Releases page](../../releases) of this repository.
 2. Download the model files listed above from the latest release (`v1.0-models`).
 3. Place each file in its corresponding folder as shown in the table.
 4. Once placed correctly, run the project as usual:
